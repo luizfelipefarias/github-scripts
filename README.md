@@ -1,5 +1,4 @@
 
-```markdown
 # Git Scripts Config
 
 Scripts práticos para configurar e remover usuário e e-mail global do Git no Windows (**PowerShell** e **CMD**), pensados para facilitar o uso em computadores compartilhados ou de laboratório e remover os dados ao final do uso.
