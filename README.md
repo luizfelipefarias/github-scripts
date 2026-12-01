@@ -131,13 +131,3 @@ pause
 
 ```
 
-```
-
-### O que foi ajustado em relação ao rascunho anterior:
-* **Separação clara entre PowerShell e CMD:** no rascunho colado, os blocos do CMD estavam dentro da cerca de código do PowerShell e os comandos de execução (`./...`) também estavam dentro do bloco de código.
-* **Uso de aspas no `set` do `.bat`:** `set "name=..."` evita problemas se houver espaços ou caracteres especiais no valor.
-* **Dados de exemplo no README público:** evita deixar seu e-mail pessoal exposto diretamente na documentação do repositório.
-
-Se quiser deixar seu e-mail real de volta ou ajustar o nome de algum arquivo `.bat`/`.ps1` para bater com o que está no repositório, é só avisar.
-
-```
